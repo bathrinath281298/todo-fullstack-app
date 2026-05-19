@@ -5,7 +5,7 @@ function App() {
   const [task, setTask] = useState("");
   const [tasks, setTasks] = useState([]);
 
-  const API = "http://127.0.0.1:8000";
+  const API = "http://16.171.253.47:8000";
 
   const fetchTasks = async () => {
     const res = await axios.get(`${API}/tasks`);
